@@ -1,7 +1,7 @@
 'use client';
-import Link from 'next/link';
+import Image from 'next/image';
 import PageHero from '@/components/PageHero';
-import { ArrowRight, Mail, Briefcase, Users, TrendingUp, Heart, Shield, Zap, Building2, Leaf, Cpu, HardHat, BarChart2 } from 'lucide-react';
+import { ArrowRight, Mail, Phone, MapPin, CheckCircle2, Maximize2, Briefcase, Users, TrendingUp, Heart, Shield, Zap, Building2, Leaf, Cpu, HardHat, BarChart2 } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -9,6 +9,12 @@ import { useLanguage } from '@/contexts/LanguageContext';
 // for multiple mailto: addressees.
 const CAREERS_EMAILS = ['hr@cofreth.com.my'];
 const CAREERS_MAILTO = CAREERS_EMAILS.join(',');
+
+const JOB_POSTER = '/careers/facilities-maintenance-technician.jpg';
+const HR_CONTACTS = [
+  { name: 'Niza', phone: '016-336 9881', tel: '+60163369881' },
+  { name: 'Masnita', phone: '016-923 5190', tel: '+60169235190' },
+];
 
 const perkIcons = [TrendingUp, Shield, Heart, Zap, Users, Briefcase];
 const areaColors = ['#6BBD45', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#ef4444'];
@@ -54,8 +60,24 @@ function AreaCard({ title, desc, i }: { title: string; desc: string; i: number }
   );
 }
 
+function JobList({ label, items }: { label: string; items: readonly string[] }) {
+  return (
+    <div className="mb-7">
+      <h4 className="font-black text-[#1B3A2D] uppercase tracking-widest mb-3 text-sm">{label}</h4>
+      <ul className="space-y-2.5">
+        {items.map(item => (
+          <li key={item} className="flex items-start gap-3 text-gray-600 leading-relaxed text-base">
+            <CheckCircle2 size={18} className="text-[#6BBD45] shrink-0 mt-1" />
+            <span className="min-w-0 break-words">{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function CareersPage() {
-  const noJobs = useScrollReveal();
+  const openings = useScrollReveal(0.05);
   const pool   = useScrollReveal();
   const { t } = useLanguage();
   const p = t.pages.careers;
@@ -141,30 +163,63 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── No Current Openings ── */}
-      <section className="py-20 bg-white">
-        <div className="max-w-3xl mx-auto px-6">
-          <div ref={noJobs.ref} className="text-center transition-all duration-700"
-            style={{ opacity: noJobs.visible ? 1 : 0, transform: noJobs.visible ? 'none' : 'translateY(30px)' }}>
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <div className="w-8 h-0.5 bg-[#6BBD45]" />
-              <span className="text-[#6BBD45] text-sm font-semibold tracking-widest uppercase">{p.openingsEyebrow}</span>
-              <div className="w-8 h-0.5 bg-[#6BBD45]" />
+      {/* ── Current Openings ── */}
+      <section id="openings" className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-6">
+          <div ref={openings.ref} className="transition-all duration-700"
+            style={{ opacity: openings.visible ? 1 : 0, transform: openings.visible ? 'none' : 'translateY(30px)' }}>
+            <div className="text-center mb-12">
+              <div className="flex items-center justify-center gap-3 mb-4">
+                <div className="w-8 h-0.5 bg-[#6BBD45]" />
+                <span className="text-[#6BBD45] text-sm font-semibold tracking-widest uppercase">{p.openingsEyebrow}</span>
+                <div className="w-8 h-0.5 bg-[#6BBD45]" />
+              </div>
+              <h2 className="text-3xl md:text-4xl font-black text-[#1B3A2D]">{p.openingsTitle}</h2>
             </div>
-            <h2 className="text-3xl md:text-4xl font-black text-[#1B3A2D] mb-6">{p.openingsTitle}</h2>
 
-            {/* No openings card */}
-            <div className="bg-white border-2 border-dashed border-gray-200 rounded-3xl p-12 flex flex-col items-center">
-              <div className="w-16 h-16 bg-[#6BBD45]/10 rounded-2xl flex items-center justify-center mb-5">
-                <Briefcase size={30} className="text-[#6BBD45]" />
+            <article className="grid grid-cols-1 lg:grid-cols-[5fr_6fr] bg-white border border-gray-200 rounded-3xl overflow-hidden shadow-xl">
+              <a href={JOB_POSTER} target="_blank" rel="noopener noreferrer"
+                className="group flex flex-col items-center justify-start gap-4 bg-gray-50 p-5 md:p-7">
+                <Image src={JOB_POSTER} width={1206} height={1280} sizes="(min-width: 1024px) 480px, 100vw"
+                  alt={`${p.job.title} — ${p.job.location}`}
+                  className="w-full h-auto rounded-2xl shadow-md transition-shadow group-hover:shadow-xl" />
+                <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#1B3A2D] group-hover:text-[#6BBD45] transition-colors">
+                  <Maximize2 size={15} /> {p.job.viewPoster}
+                </span>
+              </a>
+
+              <div className="min-w-0 p-6 md:p-10">
+                <div className="inline-flex items-center gap-2 bg-[#6BBD45]/10 border border-[#6BBD45]/30 rounded-full px-4 py-1.5 mb-4">
+                  <span className="w-2 h-2 bg-[#6BBD45] rounded-full animate-pulse" />
+                  <span className="text-sm font-bold text-[#1B3A2D]">{p.job.badge}</span>
+                </div>
+                <h3 className="text-2xl md:text-3xl font-black text-[#1B3A2D] leading-tight mb-3">{p.job.title}</h3>
+                <p className="flex items-center gap-2 text-gray-500 font-semibold mb-8 text-base">
+                  <MapPin size={18} className="text-[#6BBD45]" /> {p.job.location}
+                </p>
+
+                <JobList label={p.job.responsibilitiesLabel} items={p.job.responsibilities} />
+                <JobList label={p.job.requirementsLabel} items={p.job.requirements} />
+
+                <div className="border-t border-gray-100 pt-7">
+                  <a href={`mailto:${CAREERS_MAILTO}?subject=${encodeURIComponent('Application: Facilities Maintenance Technician (Sepang)')}`}
+                    className="inline-flex items-center justify-center gap-2 bg-[#6BBD45] hover:bg-[#5aa838] text-white font-bold px-10 py-4 rounded-full transition-all hover:-translate-y-0.5">
+                    {p.job.apply} <ArrowRight size={18} />
+                  </a>
+                  <p className="text-gray-500 mt-4 text-sm">
+                    {p.job.emailHint} <a href={`mailto:${CAREERS_MAILTO}`} className="block sm:inline font-bold text-[#1B3A2D] hover:text-[#6BBD45] break-all">{CAREERS_MAILTO}</a>
+                  </p>
+                  <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-3 text-sm">
+                    <span className="text-gray-500">{p.job.contactLabel}:</span>
+                    {HR_CONTACTS.map(h => (
+                      <a key={h.tel} href={`tel:${h.tel}`} className="inline-flex items-center gap-2 font-bold text-[#1B3A2D] hover:text-[#6BBD45] transition-colors">
+                        <Phone size={15} className="text-[#6BBD45]" /> {h.name} {h.phone}
+                      </a>
+                    ))}
+                  </div>
+                </div>
               </div>
-              <h3 className="text-xl font-black text-[#1B3A2D] mb-3">{p.noJobsTitle}</h3>
-              <p className="text-gray-500 text-base leading-relaxed max-w-md mx-auto mb-6">{p.noJobsBody}</p>
-              <div className="flex items-center gap-2 bg-[#6BBD45]/8 border border-[#6BBD45]/20 rounded-full px-5 py-2.5">
-                <span className="w-2 h-2 bg-[#6BBD45] rounded-full animate-pulse" />
-                <span className="text-sm font-semibold text-[#1B3A2D]">{p.noJobsNote}</span>
-              </div>
-            </div>
+            </article>
           </div>
         </div>
       </section>
