@@ -95,6 +95,53 @@ That integration is deliberate. A building that is well maintained, energy-optim
 
 If you are evaluating TFM for your building or portfolio, we welcome the conversation. Cofreth's team can scope a programme to your asset class, your occupancy profile, and your performance targets.`,
   },
+  {
+    id: 2,
+    slug: 'preventive-vs-predictive-maintenance',
+    category: 'Facilities Management',
+    date: '22 December 2026',
+    isoDate: '2026-12-22',
+    title: 'Preventive or Predictive Maintenance: Which Does Your Building Need?',
+    excerpt: 'Most buildings need both. Preventive maintenance follows a schedule, while predictive maintenance acts on readings from the equipment. Here is how to decide which assets deserve which.',
+    seoTitle: 'Preventive vs Predictive Maintenance for Buildings',
+    seoDescription: 'The difference between preventive and predictive maintenance, which building equipment is worth monitoring, and how to start.',
+    image: '/photos/technician-equipment.jpg',
+    author: 'Cofreth Editorial',
+    tags: ['Facilities Management', 'Preventive Maintenance', 'Predictive Maintenance', 'Malaysia'],
+    related: ['what-is-total-facilities-management'],
+    featured: false,
+    body: `Preventive maintenance services equipment on a fixed schedule. Predictive maintenance services it when readings show that its condition is changing. Most buildings need both: a schedule for everything important, and condition monitoring for the few assets whose failure would be expensive or disruptive.
+
+**What is preventive maintenance?**
+
+Preventive maintenance is planned work done by calendar or running hours, such as cleaning coils, replacing filters, checking belts and testing fire pumps. It is easy to plan and budget, and some of it is required by law or by the equipment maker. Its weakness is that it can replace parts that still had life left, or miss a fault that develops between visits.
+
+**What is predictive maintenance?**
+
+Predictive maintenance uses measurements to judge condition, so that work is done before failure but not before it is needed. Common methods include vibration analysis on pumps and fans, infrared scanning of electrical panels, oil analysis on chiller compressors, and trend data from a building management system.
+
+**Which equipment is worth monitoring?**
+
+Start with assets where three things are true:
+
+1. Failure would stop operations or affect safety or comfort across a large area.
+2. Repair or replacement is costly or slow.
+3. There is a measurable sign that appears before the failure.
+
+Chillers, large pumps, cooling tower fans and main switchboards often meet all three. A small exhaust fan usually does not.
+
+**How do you start?**
+
+Build an asset register, rank each item by the effect of its failure, and check that the existing preventive schedule is actually completed. Then choose a few critical assets, record a baseline reading for each, and decide who reviews the readings and what they do when a value changes. Data that nobody reviews prevents nothing.
+
+**What should a monthly report show?**
+
+Ask for planned work completed against planned work due, repeat faults, downtime of critical systems, and each condition warning with the action taken. These show whether maintenance is preventing problems or only responding to them.
+
+**Where can you get help?**
+
+Cofreth has provided facilities management in Malaysia since 1986. To discuss a maintenance programme for your building, contact our team.`,
+  },
 ];
 
 export default insights;

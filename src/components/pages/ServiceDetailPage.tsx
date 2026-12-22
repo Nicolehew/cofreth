@@ -119,11 +119,9 @@ function FaqSection({ serviceKey }: { serviceKey: keyof typeof FAQ_DATA }) {
                 <span className="font-semibold text-gray-900 dark:text-white text-sm leading-snug">{faq.q}</span>
                 <ChevronDown size={18} className={`shrink-0 text-[#6BBD45] transition-transform duration-200 ${open === i ? 'rotate-180' : ''}`} />
               </button>
-              {open === i && (
-                <div className="px-6 pb-5 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-100 dark:border-white/10 pt-4">
-                  {faq.a}
-                </div>
-              )}
+              <div hidden={open !== i} className="px-6 pb-5 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-100 dark:border-white/10 pt-4">
+                {faq.a}
+              </div>
             </div>
           ))}
         </div>

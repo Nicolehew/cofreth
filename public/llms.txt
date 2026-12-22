@@ -1,0 +1,19 @@
+# Cofreth (M) Sdn Bhd
+
+> Facilities management and energy services company in Subang Jaya, Malaysia, established in 1986.
+
+## Services
+- [Facilities management](https://www.cofreth.com.my/services/facilities-management)
+- [Energy services and performance contracting](https://www.cofreth.com.my/services/energy-services)
+- [Green building expertise](https://www.cofreth.com.my/services/green-expertise)
+- [Smart building technology](https://www.cofreth.com.my/services/smart-technology)
+
+## Guides
+- [What is total facilities management?](https://www.cofreth.com.my/insights/what-is-total-facilities-management)
+- [Preventive or predictive maintenance?](https://www.cofreth.com.my/insights/preventive-vs-predictive-maintenance)
+- [What is facilities management?](https://www.cofreth.com.my/news/what-is-facilities-management-malaysia-guide)
+- [What is an ESCO?](https://www.cofreth.com.my/news/what-is-esco-energy-performance-contracting-malaysia)
+
+## Company
+- [Projects](https://www.cofreth.com.my/projects)
+- [Contact](https://www.cofreth.com.my/contact)

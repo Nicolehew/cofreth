@@ -50,6 +50,17 @@ export default async function InsightDetailPage({ params }: { params: Promise<{ 
         { name: 'Insights', url: 'https://www.cofreth.com.my/insights' },
         { name: article.title, url: `https://www.cofreth.com.my/insights/${slug}` },
       ])} />
+      <JsonLd data={{
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: article.title,
+        description: article.excerpt,
+        image: `https://www.cofreth.com.my${article.image}`,
+        datePublished: article.isoDate,
+        author: { '@type': 'Organization', name: 'Cofreth (M) Sdn Bhd', url: 'https://www.cofreth.com.my' },
+        publisher: { '@id': 'https://www.cofreth.com.my/#organization' },
+        mainEntityOfPage: `https://www.cofreth.com.my/insights/${slug}`,
+      }} />
       <Navbar />
       <main>
         {/* ── Hero ── */}
