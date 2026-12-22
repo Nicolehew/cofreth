@@ -77,7 +77,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-MY" className="h-full antialiased" suppressHydrationWarning>
+    <html lang="en-MY" className="h-full antialiased" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className={`${inter.variable} font-sans min-h-full flex flex-col`}>
         <LanguageProvider>
           <ScrollProgress />
