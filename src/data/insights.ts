@@ -6,6 +6,8 @@ export interface InsightArticle {
   isoDate: string;
   title: string;
   excerpt: string;
+  seoTitle?: string;        // shorter title for search results
+  seoDescription?: string;  // meta description, max 160 characters
   body: string;
   image: string;
   author: string;
@@ -23,6 +25,7 @@ const insights: InsightArticle[] = [
     isoDate: '2026-09-01',
     title: 'What Is Total Facilities Management?',
     excerpt: 'Total Facilities Management (TFM) integrates every building discipline — from MEP maintenance and cleaning to security and energy management — under a single accountable contract. Here\'s what it means in practice, why Malaysia\'s most complex built environments rely on it, and how to know if your building is ready.',
+    seoDescription: "Total Facilities Management (TFM) puts MEP maintenance, cleaning, security and energy management under one contract. How it works in Malaysia.",
     image: '/news/neeap-2-launch.jpg',
     author: 'Cofreth Editorial',
     tags: ['Facilities Management', 'Total FM', 'ISO 41001', 'Malaysia', 'Built Environment'],
@@ -84,7 +87,7 @@ If the answer to three or more of these is yes, TFM is worth a serious evaluatio
 
 **How Cofreth Delivers TFM**
 
-Cofreth has managed Malaysia's most demanding built environments for over 38 years. Our portfolio includes the Putrajaya International Convention Centre (PICC), Menara PJD, and dozens of government and commercial properties across the country.
+Cofreth has managed Malaysia's most demanding built environments since 1986. Our portfolio includes the Putrajaya International Convention Centre (PICC), Menara PJD, and dozens of government and commercial properties across the country.
 
 Our TFM model integrates four capabilities that most FM companies keep separate: Total FM operations, Energy Performance Contracting (our CoPC® model), Green Building consultancy, and Smart Building technology through ARCHIBUS and IoT deployment.
 

@@ -4,7 +4,7 @@ import ContactPage from '@/components/pages/ContactPage';
 import { JsonLd, COFRETH_ORG } from '@/components/JsonLd';
 
 export const metadata = {
-  title: 'Contact Cofreth | FM & Energy Services Malaysia',
+  title: { absolute: "Contact Cofreth | FM & Energy Services Malaysia" },
   description:
     'Contact Cofreth in Subang Jaya, Selangor. Tel: +603-8023-8878. Enquiries for FM, energy & green building services welcome. Mon–Fri 8:30am–5:30pm.',
   alternates: { canonical: '/contact' },

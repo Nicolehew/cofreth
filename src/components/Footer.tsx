@@ -14,6 +14,7 @@ const serviceHrefs = [
 const quickLinkHrefBase = [
   { href: '/',          navKey: 'home' as const,      footerKey: null },
   { href: '/about',     navKey: 'about' as const,     footerKey: null },
+  { href: '/why-cofreth', navKey: null,               footerKey: 'whyLabel' as const },
   { href: '/awards',    navKey: null,                 footerKey: 'awardsLabel' as const },
   { href: '/group',     navKey: null,                 footerKey: 'groupLabel' as const },
   { href: '/services',  navKey: null,                 footerKey: 'servicesLabel' as const },

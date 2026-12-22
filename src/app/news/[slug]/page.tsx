@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import { JsonLd, breadcrumbSchema, COFRETH_ORG } from '@/components/JsonLd';
 import news, { getArticleBySlug, getRelatedArticles } from '@/data/news';
 import { Calendar, MapPin, Tag, ArrowLeft, ArrowRight, FileText } from 'lucide-react';
+import { articleTitle } from '@/lib/seo';
 
 /* ── SSG: pre-render all known slugs at build time ── */
 export function generateStaticParams() {
@@ -22,8 +23,8 @@ export async function generateMetadata(
   if (!article) return {};
 
   return {
-    title:       article.title,
-    description: article.excerpt,
+    title:       articleTitle(article.seoTitle ?? article.title),
+    description: article.seoDescription ?? article.excerpt,
     alternates:  { canonical: `/news/${slug}` },
     openGraph: {
       type:        'article',
@@ -54,7 +55,7 @@ export default async function ArticlePage(
     '@type':        'NewsArticle',
     headline:       article.title,
     description:    article.excerpt,
-    image:          article.image,
+    image:          new URL(article.image, 'https://www.cofreth.com.my').href,
     datePublished:  article.isoDate,
     dateModified:   article.isoDate,
     author: {

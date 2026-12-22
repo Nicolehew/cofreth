@@ -123,10 +123,10 @@ export default function AwardsPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/conference-audience.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
         stats={HS_NUMS.map((num, i) => ({ num, label: p.heroStats[i] }))}
       />

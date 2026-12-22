@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import Link from 'next/link';
 import { CheckCircle, ArrowLeft, Building2, Zap, Leaf, Cpu, LucideIcon, ChevronDown } from 'lucide-react';
 import { useState } from 'react';
@@ -20,7 +21,7 @@ function SectionRow({ sec, index }: { sec: SectionData; index: number }) {
         {/* Image panel */}
         {sec.image && (
           <div className={`relative h-64 lg:h-auto min-h-[280px] ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
-            <img src={sec.image} alt={sec.title} className="absolute inset-0 w-full h-full object-cover" />
+            <Image src={sec.image} alt={sec.title} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg, rgba(15,36,25,0.55) 0%, transparent 70%)' }} />
             <div className="absolute top-5 left-5">
               <span className="bg-[#6BBD45] text-white text-xs font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">
@@ -58,10 +59,10 @@ function SectionRow({ sec, index }: { sec: SectionData; index: number }) {
 
 const SECTION_IMAGES: Record<string, (string | undefined)[]> = {
   fm: [
-    'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&fit=crop',
-    'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80&fit=crop',
-    'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80&fit=crop',
-    'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80&fit=crop',
+    '/photos/office-interior.jpg',
+    '/photos/electronics-repair.jpg',
+    '/photos/construction-workers.jpg',
+    '/photos/office-presentation.jpg',
   ],
   energy: [undefined, undefined, undefined, undefined],
   green: [undefined, undefined, undefined, undefined],
@@ -76,7 +77,7 @@ const FAQ_DATA: Record<string, FaqItem[]> = {
     { q: 'Which FM company in Malaysia has ISO 41001 certification?', a: 'Cofreth (M) Sdn Bhd was the first facilities management company in Malaysia to achieve ISO 41001:2018 certification — the international standard for FM management systems. This certification confirms that Cofreth\'s FM processes meet the highest global standards for quality, efficiency, and accountability.' },
     { q: 'What buildings has Cofreth managed in Malaysia?', a: 'Cofreth has managed some of Malaysia\'s most prominent buildings, including KLIA2 (Kuala Lumpur International Airport 2), the Putrajaya International Convention Centre (PICC), Menara AIA, Menara PJD, PNB 1194, Menara Genesis, and numerous government and commercial towers across Malaysia.' },
     { q: 'What does a Total FM contract typically cover?', a: 'A Total FM contract from Cofreth covers six core domains: (1) Mechanical, Electrical & Plumbing (MEP) maintenance; (2) soft services — cleaning, waste management, landscaping; (3) security and access control; (4) energy management and reporting; (5) asset lifecycle management using ARCHIBUS; and (6) a single helpdesk and occupant services point of contact.' },
-    { q: 'How long has Cofreth been providing facilities management in Malaysia?', a: 'Cofreth (M) Sdn Bhd has been providing facilities management and building services in Malaysia since 1986 — over 38 years of continuous operation. The company is a 5× Frost & Sullivan Malaysia FM Service Provider of the Year award winner.' },
+    { q: 'How long has Cofreth been providing facilities management in Malaysia?', a: 'Cofreth (M) Sdn Bhd has been providing facilities management and building services in Malaysia since 1986. The company is a 5× Frost & Sullivan Malaysia FM Service Provider of the Year award winner.' },
   ],
   energy: [
     { q: 'What is Energy Performance Contracting (EPC) in Malaysia?', a: 'Energy Performance Contracting (EPC) is a financing model where an Energy Service Company (ESCO) like Cofreth implements energy efficiency upgrades and guarantees the resulting savings. The client pays for the project from the actual energy savings achieved — no upfront capital required. If the savings target is not met, Cofreth covers the shortfall.' },
@@ -155,7 +156,7 @@ export default function ServiceDetailPage({ serviceKey, iconName, heroImage }: P
     <>
       {/* Hero with photo */}
       <div className="relative min-h-[60vh] flex items-end overflow-hidden">
-        <img src={heroImage} alt={sd.title} className="absolute inset-0 w-full h-full object-cover" />
+        <Image src={heroImage} alt={sd.title} fill preload sizes="100vw" className="object-cover" />
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(8,20,14,0.97) 0%, rgba(10,28,18,0.75) 50%, rgba(8,20,14,0.40) 100%)' }} />
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#6BBD45 1px, transparent 1px), linear-gradient(90deg, #6BBD45 1px, transparent 1px)', backgroundSize: '60px 60px' }} />
 
@@ -192,7 +193,7 @@ export default function ServiceDetailPage({ serviceKey, iconName, heroImage }: P
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <div className="relative rounded-3xl overflow-hidden">
-            <img src={heroImage} alt="" className="absolute inset-0 w-full h-full object-cover" />
+            <Image src={heroImage} alt="" fill sizes="(min-width: 896px) 848px, 100vw" className="object-cover" />
             <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg, rgba(8,20,14,0.96) 0%, rgba(15,36,25,0.94) 100%)' }} />
             <div className="relative p-14 text-white">
               <div className="w-16 h-16 bg-[#6BBD45] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">

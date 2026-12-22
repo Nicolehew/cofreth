@@ -1,13 +1,13 @@
 import AboutMainContent from '@/components/about/AboutMainContent';
 
 export const metadata = {
-  title: "About Cofreth | Malaysia's FM & Energy Pioneer Since 1986",
+  title: { absolute: "About Cofreth | FM & Energy Services Since 1986" },
   description:
-    "Established 1986 — Malaysia's first ISO-certified FM company & registered ESCO. 38+ years serving airports, hospitals, universities & government buildings nationwide.",
+    "Established in 1986, Cofreth provides facilities management and energy services to airports, hospitals, universities and government buildings in Malaysia.",
   alternates: { canonical: '/about' },
   openGraph: {
     title:       "About Cofreth | Malaysia's FM & Energy Pioneer Since 1986",
-    description: "Established 1986 — Malaysia's first ISO-certified FM company & registered ESCO. 38+ years serving landmark buildings nationwide.",
+    description: "Established 1986 — Malaysia's first ISO-certified FM company & registered ESCO, serving landmark buildings nationwide.",
     url:         'https://www.cofreth.com.my/about',
   },
 };

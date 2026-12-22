@@ -1,14 +1,15 @@
 'use client';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Building2, Zap, Leaf, Cpu, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const serviceBase = [
-  { icon: Building2, href: '/services/facilities-management', tags: ['Total FM', 'O&M', 'Consultancy'],        image: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=900&q=80&fit=crop&auto=format' },
-  { icon: Zap,       href: '/services/energy-services',       tags: ['Energy Audit', 'CEEP©', 'CoPC'],         image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900&q=80&fit=crop&auto=format' },
-  { icon: Leaf,      href: '/services/green-expertise',       tags: ['Green Building', 'Solar', 'Cogeneration'],image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=900&q=80&fit=crop&auto=format' },
-  { icon: Cpu,       href: '/services/smart-technology',      tags: ['ARCHIBUS', 'BIM', 'IoT Monitoring'],      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80&fit=crop&auto=format' },
+  { icon: Building2, href: '/services/facilities-management', tags: ['Total FM', 'O&M', 'Consultancy'],        image: '/photos/city-skyline-night.jpg' },
+  { icon: Zap,       href: '/services/energy-services',       tags: ['Energy Audit', 'CEEP©', 'CoPC'],         image: '/photos/transmission-towers-sunset.jpg' },
+  { icon: Leaf,      href: '/services/green-expertise',       tags: ['Green Building', 'Solar', 'Cogeneration'],image: '/photos/solar-panels.jpg' },
+  { icon: Cpu,       href: '/services/smart-technology',      tags: ['ARCHIBUS', 'BIM', 'IoT Monitoring'],      image: '/photos/technician-equipment.jpg' },
 ];
 
 export default function HomeServices() {
@@ -53,10 +54,12 @@ export default function HomeServices() {
 
                 {/* Top image strip */}
                 <div className="relative h-52 overflow-hidden">
-                  <img
+                  <Image
                     src={svc.image}
                     alt={svc.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    fill
+                    sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   {/* Subtle dark overlay for depth */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />

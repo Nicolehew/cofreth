@@ -18,7 +18,7 @@ const en = {
   },
   hero: {
     slide1Lines: ['Built Environment', 'Adds'], slide1Accent: 'CONFIDENCE',
-    slide1Sub: 'Over 38 years of trusted facility management excellence across Malaysia.',
+    slide1Sub: 'Trusted facility management excellence across Malaysia since 1986.',
     slide2Lines: ['Total Facility', 'Management'], slide2Accent: 'Solutions',
     slide2Sub: 'Comprehensive, technology-driven FM services for every sector.',
     slide3Lines: ['We LOWER Your', 'Total Cost of'], slide3Accent: 'Ownership',
@@ -77,7 +77,7 @@ const en = {
     about: {
       heroEyebrow: 'Cofreth At A Glance',
       heroEyebrowSub: 'Reg. No. 198601002912 (152066-P) · Est. 1986, Subang Jaya',
-      heroTitle1: '38 Years of', heroTitleAccent: 'FM Excellence',
+      heroTitle1: 'FM Excellence', heroTitleAccent: 'Since 1986',
       heroSubtitle: "Since 1986, Cofreth has been Malaysia's pioneer in integrated facilities management, energy services, and sustainable built environment solutions.",
       heroStats: ['Years of Excellence', 'Major Clients', 'ISO Certifications', 'Frost & Sullivan'],
       nav: {
@@ -99,7 +99,7 @@ const en = {
       },
       firstsSection: {
         eyebrow: 'Our Many Firsts', title: 'Industry-Leading Milestones',
-        subtitle: 'For over 38 years, Cofreth has pioneered breakthroughs in FM and energy services — setting standards that the industry still follows today.',
+        subtitle: 'Since 1986, Cofreth has pioneered breakthroughs in FM and energy services — setting standards that the industry still follows today.',
         milestones: [
           'Cofreth (M) Sdn Bhd incorporated in Malaysia (Reg. No. 198601002912 | 152066-P)',
           'First FM company in Malaysia to achieve ISO 9002:1994 accreditation; First to provide a Comprehensive FM Contract',
@@ -116,7 +116,7 @@ const en = {
           'BrandLaureate SMEs BestBrands Award — Industrial Facilities Management category',
           'First ESCO to win 1st Prize at inaugural National Energy Awards (NEA) · SME Icons Award · ASEAN Energy Award 1st Runner Up',
           'NEA 2021 Energy Performance Contracting (EPC) Champion Award — jointly with Besi Apac',
-          '5× ISO certified ESCO with 38+ years of excellence, serving airports, data centres, universities and landmark buildings across Malaysia',
+          '5× ISO certified ESCO established in 1986, serving airports, data centres, universities and landmark buildings across Malaysia',
         ],
       },
       philosophySection: {
@@ -308,7 +308,7 @@ const en = {
     home: {
       awards: {
         eyebrow: 'Recognition', title1: 'Industry-Recognised', titleAccent: 'Excellence',
-        subtitle: 'Over 38 years of award-winning performance — from national energy champions to ASEAN regional recognition.',
+        subtitle: 'Award-winning performance since 1986 — from national energy champions to ASEAN regional recognition.',
         items: [
           { body: 'National Energy Award (NEA)', title: 'Champion — Energy Performance Contracting' },
           { body: 'ASEAN Energy Awards', title: 'ASEAN Regional Recognition — Singapore' },
@@ -326,7 +326,7 @@ const en = {
       firsts: {
         eyebrow: 'Industry Firsts', title1: 'Our Many', titleAccent: 'Firsts',
         subtitle: "For nearly four decades, Cofreth has led Malaysia's FM and energy industry — pioneering new standards, new technologies and new ways to serve clients better.",
-        ctaBadge: '10 industry firsts across 38 years', ctaLink: 'Our Full Story',
+        ctaBadge: '10 industry firsts since 1986', ctaLink: 'Our Full Story',
         items: [
           { badge: '🏆 1st in Malaysia', title: 'ISO-Certified FM Company', desc: 'First Facilities Management company in Malaysia to achieve ISO 9002:1994 accreditation — setting the quality benchmark for the entire industry.' },
           { badge: '🥇 1st in Malaysia', title: 'Comprehensive FM Contract', desc: 'First to provide a Comprehensive Facilities Management Contract — introducing the single-source FM model that is now industry standard.' },
@@ -359,7 +359,7 @@ const en = {
       },
       video: {
         eyebrow: 'Who We Are', title1: 'See Cofreth in', titleAccent: 'Action',
-        subtitle: '38 years of facilities management excellence across Malaysia — from airports to data centres. Watch our story unfold.',
+        subtitle: 'Facilities management excellence across Malaysia since 1986 — from airports to data centres. Watch our story unfold.',
         caption: 'Cofreth (M) Sdn Bhd — Corporate Video',
         tagline: "Malaysia's Leading FM & Energy Services Company",
         statsLabels: ['Years of Excellence', 'Major Clients', 'Frost & Sullivan Awards', 'ISO Certified'],
@@ -368,7 +368,7 @@ const en = {
         eyebrow: 'Why Choose Us', title: 'The Cofreth Advantage',
         subtitle: "Decades of expertise, cutting-edge technology, and a commitment to excellence set us apart as Malaysia's premier FM and energy solutions provider.",
         items: [
-          { title: '38+ Years Experience', desc: "Founded in 1986, one of Malaysia's most experienced Total FM providers with a proven track record." },
+          { title: 'Experience Since 1986', desc: "Founded in 1986, one of Malaysia's most experienced Total FM providers with a proven track record." },
           { title: '5× ISO Certified', desc: 'Certified under ISO 9001, 14001, 45001, 50001 and 41001 — quality, environment, safety, energy and FM.' },
           { title: 'Energy Innovation Leader', desc: 'First in Asia to design District Cooling System with Thermal Energy Storage (1997–2000).' },
           { title: 'Registered ESCO', desc: 'Accredited by Malaysia Green Technology Corporation and MAESCO for energy services.' },
@@ -397,7 +397,7 @@ const en = {
     careers: {
       heroEyebrow: 'Join Our Team', heroEyebrowSub: "We're hiring — Subang Jaya & nationwide",
       heroTitle1: 'Build Your Career', heroTitleAccent: 'With Cofreth',
-      heroSubtitle: "Join Malaysia's leading Facilities Management and Energy Services company. 38 years of excellence — and we're still growing. Be part of a team that shapes the built environment.",
+      heroSubtitle: "Join Malaysia's leading Facilities Management and Energy Services company. Established in 1986 — and we're still growing. Be part of a team that shapes the built environment.",
       heroStats: ['Years of Growth', 'Major Clients', 'Award Winning', 'ISO Certifications'],
       lifeEyebrow: 'Life at Cofreth', lifeTitle: 'Real People. Real Work.',
       whyEyebrow: 'Why Join Us', whyTitle: 'Why Work at Cofreth?',
@@ -431,7 +431,7 @@ const en = {
         { title: 'Comprehensive Benefits', desc: 'Competitive salary, medical coverage, performance bonuses and annual increment reviews.' },
         { title: 'Work-Life Balance', desc: 'Supportive environment that respects personal time with flexible working where possible.' },
         { title: 'Meaningful Work', desc: "Contribute directly to Malaysia's sustainability journey through energy and green building programmes." },
-        { title: 'Great Team Culture', desc: '38+ years of camaraderie — a professional yet close-knit team that celebrates wins together.' },
+        { title: 'Great Team Culture', desc: 'Camaraderie built since 1986 — a professional yet close-knit team that celebrates wins together.' },
         { title: 'Diverse Experience', desc: 'Work across airports, data centres, convention centres, universities and landmark buildings.' },
       ],
       areas: [
@@ -446,7 +446,7 @@ const en = {
     clientele: {
       heroEyebrow: 'Our Clientele', heroEyebrowSub: 'Banking · Industry · Telco · Property · Government',
       heroTitle1: "Trusted by Malaysia's", heroTitleAccent: 'Leading Organisations',
-      heroSubtitle: 'For over 38 years, Cofreth has earned the trust of 30+ of Malaysia\'s most respected organisations across banking, industry, telecommunications, and property sectors.',
+      heroSubtitle: 'Since 1986, Cofreth has earned the trust of 30+ of Malaysia\'s most respected organisations across banking, industry, telecommunications, and property sectors.',
       quote: 'Our clients choose Cofreth not just for our technical expertise, but for our commitment to accountability, transparency, and guaranteed outcomes.',
       quoteAuthor: 'Cofreth Leadership',
       sectors: ['Banking & Finance', 'Insurance', 'Industrial & Manufacturing', 'Telecommunications', 'Property & Hospitality'],
@@ -528,13 +528,13 @@ const en = {
     serviceDetails: {
       fm: {
         title: 'Total Facilities Management', subtitle: "Malaysia's First ISO 41001-Certified FM Company",
-        intro: "Cofreth (M) Sdn Bhd has delivered Total Facilities Management across Malaysia's most critical built environments for over 38 years. From the Putrajaya International Convention Centre to premium commercial towers, our integrated FM model covers every discipline — MEP maintenance, soft services, asset management, and 24/7 operations — under one accountable contract. We don't just manage buildings; we protect the performance of the people and organisations inside them.",
+        intro: "Cofreth (M) Sdn Bhd has delivered Total Facilities Management across Malaysia's most critical built environments since 1986. From the Putrajaya International Convention Centre to premium commercial towers, our integrated FM model covers every discipline — MEP maintenance, soft services, asset management, and 24/7 operations — under one accountable contract. We don't just manage buildings; we protect the performance of the people and organisations inside them.",
         ctaText: 'Speak to Our FM Team About Your Building',
         sections: [
           { title: 'Total Facility Management', desc: 'Our Total FM service provides a single-source solution for all your facility needs. We manage the full spectrum of hard and soft services, ensuring seamless operations across your entire portfolio.', points: ['Single point of accountability', 'Integrated hard & soft services', 'Preventive & corrective maintenance', 'Asset lifecycle management', '24/7 helpdesk and rapid response'] },
           { title: 'Operation & Maintenance', desc: 'Our O&M services are designed to maximise equipment uptime, minimise breakdowns, and reduce total cost of ownership. We employ trained technicians and use structured PPM schedules to keep all MEP systems in peak condition.', points: ['Mechanical, Electrical & Plumbing (MEP) maintenance', 'Planned Preventive Maintenance (PPM)', 'Corrective maintenance & emergency response', 'Energy system monitoring', 'Compliance with regulatory requirements'] },
           { title: 'Technical Due Diligence', desc: "Before acquiring, leasing, or refurbishing a property, our Technical Due Diligence service provides an independent, expert assessment of the building's condition, system performance, and future maintenance liabilities.", points: ['Building condition assessments', 'MEP systems evaluation', 'Compliance & regulatory review', 'Capital expenditure forecasting', 'Independent technical reports'] },
-          { title: 'FM Consultancy Services', desc: 'Drawing on 38+ years of FM expertise, our consultancy team provides strategic advice on FM strategy, procurement, benchmarking, and performance improvement.', points: ['FM strategy & governance', 'Procurement & tendering support', 'Performance benchmarking', 'Process improvement & SLA development', 'Training & capability building'] },
+          { title: 'FM Consultancy Services', desc: 'Drawing on FM expertise built since 1986, our consultancy team provides strategic advice on FM strategy, procurement, benchmarking, and performance improvement.', points: ['FM strategy & governance', 'Procurement & tendering support', 'Performance benchmarking', 'Process improvement & SLA development', 'Training & capability building'] },
         ],
       },
       energy: {
@@ -592,6 +592,7 @@ const en = {
     privacyPolicy: 'Privacy Policy',
     terms: 'Terms of Service',
     copyright: 'Cofreth (M) Sdn Bhd (152066-P). All Rights Reserved.',
+    whyLabel: 'Why Cofreth',
     awardsLabel: 'Awards & Recognition',
     groupLabel: 'Group of Companies',
     servicesLabel: 'Services',

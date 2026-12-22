@@ -51,7 +51,7 @@ export default function HomeSME() {
             <div className="w-8 h-0.5 bg-[#6BBD45]" />
           </div>
           <h2 className="text-3xl md:text-5xl font-black text-[#1B3A2D] mb-4 leading-tight">
-            {p.title1}<br className="hidden sm:block" /> {p.title2}
+            {p.title1}{' '}<br className="hidden sm:block" /> {p.title2}
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">{p.subtitle}</p>
         </div>

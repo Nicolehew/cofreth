@@ -1,14 +1,15 @@
 'use client';
+import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const PROJECT_META = [
-  { location: 'Sepang, Selangor', image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80&fit=crop', wide: true },
-  { location: 'Malaysia',         image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80&fit=crop', wide: false },
-  { location: 'Kuala Lumpur',     image: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80&fit=crop', wide: false },
-  { location: 'Putrajaya',        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&fit=crop', wide: false },
+  { location: 'Sepang, Selangor', image: '/photos/aircraft-wing.jpg', wide: true },
+  { location: 'Malaysia',         image: '/photos/meeting-room.jpg', wide: false },
+  { location: 'Kuala Lumpur',     image: '/photos/city-skyline-sunrise.jpg', wide: false },
+  { location: 'Putrajaya',        image: '/photos/office-interior.jpg', wide: false },
 ];
 
 function ProjectTile({ name, type, note, location, image, wide, delay, className = '' }: { name: string; type: string; note: string; location: string; image: string; wide: boolean; delay: number; className?: string }) {
@@ -18,8 +19,9 @@ function ProjectTile({ name, type, note, location, image, wide, delay, className
       style={{ opacity: reveal.visible ? 1 : 0, transform: reveal.visible ? 'none' : 'translateY(40px)', transitionDelay: `${delay}ms` }}>
       {/* The feature tile spans two rows — fill them, or it leaves a gap underneath */}
       <div className={`group relative rounded-2xl overflow-hidden cursor-default ${wide ? 'h-full' : ''}`} style={{ minHeight: wide ? 320 : 240 }}>
-        <img src={image} alt={name}
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+        <Image src={image} alt={name} fill
+          sizes={wide ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 768px) 33vw, 50vw'}
+          className="object-cover transition-transform duration-700 group-hover:scale-105" />
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(4,10,6,0.95) 0%, rgba(4,10,6,0.50) 55%, transparent 100%)' }} />
         <div className="absolute inset-0 p-5 flex flex-col justify-end">
           <span className="text-[10px] font-bold text-[#6BBD45] tracking-widest uppercase mb-1">{type}</span>
@@ -53,7 +55,7 @@ export default function HomeProjects() {
               <span className="text-[#6BBD45] text-sm font-bold tracking-widest uppercase">{p.eyebrow}</span>
             </div>
             <h2 className="text-4xl md:text-5xl font-black text-[#1B3A2D] leading-tight">
-              {p.title1}<br />{p.title2}
+              {p.title1}{' '}<br />{p.title2}
             </h2>
           </div>
           <Link href="/projects"

@@ -1,14 +1,15 @@
 'use client';
 import { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Building2, Zap, Leaf, Cpu, Play } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const slideBgs = [
-  'https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1920&q=90',
-  'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=90',
-  'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=90',
-  'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1920&q=90',
+  '/photos/city-skyline-night.jpg',
+  '/photos/construction-workers.jpg',
+  '/photos/construction-site-team.jpg',
+  '/photos/curved-building-facade.jpg',
 ];
 
 const serviceIcons = [
@@ -32,7 +33,7 @@ function AnimWords({ text, delay = 0, className = '' }: { text: string; delay?: 
               opacity: 0,
             }}
           >
-            {word}
+            {word}{' '}
           </span>
         </span>
       ))}
@@ -55,6 +56,8 @@ function FadeIn({ children, delay = 0, className = '' }: { children: React.React
 export default function Hero() {
   const [index, setIndex]         = useState(0);
   const [videoOpen, setVideoOpen] = useState(false);
+  // Only the first photo loads with the page; the rest follow before the first slide change.
+  const [loadAll, setLoadAll]     = useState(false);
   const timerRef = useRef<ReturnType<typeof setInterval>>(null);
   const { t } = useLanguage();
 
@@ -77,10 +80,11 @@ export default function Hero() {
 
   useEffect(() => {
     startTimer();
-    return () => { if (timerRef.current) clearInterval(timerRef.current); };
+    const preloadRest = setTimeout(() => setLoadAll(true), 4000);
+    return () => { clearTimeout(preloadRest); if (timerRef.current) clearInterval(timerRef.current); };
   }, []);
 
-  const goTo = (i: number) => { setIndex(i); startTimer(); };
+  const goTo = (i: number) => { setLoadAll(true); setIndex(i); startTimer(); };
   const slide = slides[index];
 
   return (
@@ -100,12 +104,14 @@ export default function Hero() {
           <div
             className="absolute inset-0"
             style={{
-              backgroundImage: `url(${s.bg})`,
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
               animation: i === index ? 'kenBurns 12s ease-in-out forwards' : 'none',
             }}
-          />
+          >
+            {(i === 0 || loadAll) && (
+              <Image src={s.bg} alt="" fill sizes="100vw" className="object-cover"
+                {...(i === 0 ? { preload: true } : { loading: 'eager' as const })} />
+            )}
+          </div>
         </div>
       ))}
 

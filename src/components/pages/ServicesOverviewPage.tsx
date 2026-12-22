@@ -5,6 +5,7 @@ import { Building2, Zap, Leaf, Cpu, ArrowRight, CheckCircle } from 'lucide-react
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useState } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 interface ServiceEntry {
   icon: React.ElementType;
@@ -81,7 +82,7 @@ export default function ServicesOverviewPage() {
       title: sd.fm.title,
       desc: sd.fm.intro,
       items: sd.fm.sections.map(s => s.title),
-      stat: { value: '38+', label: p.serviceStats[0] },
+      stat: { value: `${YEARS_IN_BUSINESS}`, label: p.serviceStats[0] },
     },
     {
       icon: Zap, href: '/services/energy-services',
@@ -112,16 +113,16 @@ export default function ServicesOverviewPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/construction-workers.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
         stats={[
           { num: '4',    label: p.heroStats[0] },
           { num: '5×',   label: p.heroStats[1] },
           { num: 'ESCO', label: p.heroStats[2] },
-          { num: '38+',  label: p.heroStats[3] },
+          { num: `${YEARS_IN_BUSINESS}`,  label: p.heroStats[3] },
         ]}
       />
 

@@ -45,10 +45,10 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/office-corridor.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
         stats={[]}
       />

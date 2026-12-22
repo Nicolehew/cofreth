@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import AwardsPage from '@/components/pages/AwardsPage';
 
 export const metadata = {
-  title: 'Cofreth Awards | Frost & Sullivan, NEA & ASEAN Recognition',
+  title: { absolute: "Cofreth Awards | Frost & Sullivan, NEA & ASEAN" },
   description:
     "5× Frost & Sullivan Malaysia Excellence Award, NEA EPC Champion 2022, ASEAN Energy Award & more. Malaysia's most decorated FM & energy company.",
   alternates: { canonical: '/awards' },

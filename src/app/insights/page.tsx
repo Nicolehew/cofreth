@@ -6,9 +6,9 @@ import insights from '@/data/insights';
 import { JsonLd, breadcrumbSchema } from '@/components/JsonLd';
 
 export const metadata = {
-  title: 'Insights | FM, Energy & Sustainability in Malaysia | Cofreth',
+  title: "FM, Energy & Sustainability Insights",
   description:
-    'Practical insights on facilities management, energy performance contracting, green buildings, and smart technology from Cofreth — Malaysia\'s leading integrated FM company.',
+    "Practical guides to facilities management, energy performance contracting, green buildings and smart technology in Malaysia, from the Cofreth team.",
   alternates: { canonical: '/insights' },
   openGraph: {
     title: 'Insights | FM, Energy & Sustainability in Malaysia | Cofreth',
@@ -47,7 +47,7 @@ export default function InsightsPage() {
               Expert Perspectives on the Built Environment
             </h1>
             <p className="mt-4 text-white/70 max-w-xl text-lg">
-              Facilities management, energy performance, green buildings, and smart technology — explained by the team that has been doing it for 38 years.
+              Facilities management, energy performance, green buildings, and smart technology — explained by the team that has been doing it since 1986.
             </p>
           </div>
         </section>

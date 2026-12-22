@@ -3,9 +3,9 @@ import Footer from '@/components/Footer';
 import ProjectsPage from '@/components/pages/ProjectsPage';
 
 export const metadata = {
-  title: 'Project Portfolio | Cofreth FM & Energy Malaysia',
+  title: "FM & Energy Project Portfolio",
   description:
-    '38+ years of landmark projects — KLIA2, Putrajaya ICC, KL Eco City, data centres, hospitals & universities. Malaysia\'s most experienced FM & energy company.',
+    "Landmark FM and energy projects by Cofreth: KLIA2, Putrajaya ICC, KL Eco City, data centres, hospitals and universities across Malaysia.",
   alternates: { canonical: '/projects' },
   openGraph: {
     title:       'Project Portfolio | Cofreth FM & Energy Malaysia',

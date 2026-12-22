@@ -1,9 +1,9 @@
 import ProcessesContent from '@/components/about/ProcessesContent';
 
 export const metadata = {
-  title: 'Our Processes — ISO Certified FM & Energy Delivery',
+  title: "Service Processes & ISO Standards",
   description:
-    'Cofreth service processes are certified to ISO 45001, 9001, 14001, 50001 & 41001 by SIRIM QAS. PDCA-driven delivery for Facilities Management and Energy Performance Contracting across Malaysia.',
+    "How Cofreth delivers facilities management and energy performance contracting in Malaysia, using PDCA-driven processes built on ISO standards.",
   alternates: { canonical: '/about/processes' },
   openGraph: { title: 'Our Processes | Cofreth Malaysia', url: 'https://www.cofreth.com.my/about/processes' },
 };

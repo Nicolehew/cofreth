@@ -179,7 +179,7 @@ export default function Navbar() {
             width={180}
             height={72}
             className="object-contain w-[140px] xl:w-[170px] h-auto max-w-full"
-            unoptimized
+            loading="eager"
           />
         </Link>
 

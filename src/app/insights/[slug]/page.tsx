@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import insights from '@/data/insights';
 import { JsonLd, breadcrumbSchema } from '@/components/JsonLd';
 import { ArrowLeft } from 'lucide-react';
+import { articleTitle } from '@/lib/seo';
 
 export function generateStaticParams() {
   return insights.map(a => ({ slug: a.slug }));
@@ -16,8 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = insights.find(a => a.slug === slug);
   if (!article) return {};
   return {
-    title: `${article.title} | Cofreth Insights`,
-    description: article.excerpt,
+    title: articleTitle(article.seoTitle ?? article.title),
+    description: article.seoDescription ?? article.excerpt,
     alternates: { canonical: `/insights/${slug}` },
     openGraph: {
       title: article.title,

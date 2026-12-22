@@ -6,6 +6,7 @@ import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useState } from 'react';
 import news, { type NewsArticle } from '@/data/news';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 
 function FeaturedCard({ item, readMore, catLabel, titleLabel, excerptLabel }: { item: NewsArticle; readMore: string; catLabel: (c: string) => string; titleLabel: string; excerptLabel: string }) {
@@ -95,10 +96,7 @@ export default function NewsPage() {
       <div className="relative overflow-hidden border-b border-white/10 pt-[120px] md:pt-[140px]">
         {/* Background image */}
         <div className="absolute inset-0">
-          <div className="absolute inset-0" style={{
-            backgroundImage: 'url(https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1920&q=90)',
-            backgroundSize: 'cover', backgroundPosition: 'center',
-          }} />
+          <Image src="/photos/curved-building-facade.jpg" alt="" fill preload sizes="100vw" className="object-cover" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(10,24,16,0.88) 0%, rgba(10,24,16,0.65) 55%, rgba(10,24,16,0.72) 100%)' }} />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(10,24,16,0.75) 0%, transparent 55%)' }} />
           <div className="absolute inset-0 pointer-events-none" style={{ backgroundImage: 'radial-gradient(#6BBD45 1px, transparent 1px)', backgroundSize: '28px 28px', opacity: 0.04 }} />
@@ -121,8 +119,8 @@ export default function NewsPage() {
           {/* Main heading */}
           <h1 className="font-black text-white leading-none mb-5"
             style={{ fontSize: 'clamp(2.6rem, 6vw, 4.5rem)', letterSpacing: '-0.02em' }}>
-            {p.title1}<br />
-            <span className="text-[#6BBD45]">{p.titleAccent}</span> &amp;<br />
+            {p.title1}{' '}<br />
+            <span className="text-[#6BBD45]">{p.titleAccent}</span>{' '}<br />
             {p.title3}
           </h1>
 
@@ -131,7 +129,7 @@ export default function NewsPage() {
           {/* Stats strip */}
           <div className="flex flex-wrap gap-0 border-t border-white/15">
             {[
-              { num: '38+', label: p.statsLabels[0] },
+              { num: `${YEARS_IN_BUSINESS}`, label: p.statsLabels[0] },
               { num: '5×',  label: p.statsLabels[1] },
               { num: 'NEA', label: p.statsLabels[2] },
               { num: '5',   label: p.statsLabels[3] },

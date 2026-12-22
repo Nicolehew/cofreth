@@ -1,9 +1,9 @@
 import PhilosophyContent from '@/components/about/PhilosophyContent';
 
 export const metadata = {
-  title: 'Our Philosophy — How Cofreth Thinks & Works',
+  title: "Our Philosophy",
   description:
-    "Six guiding principles behind Cofreth's service delivery: safety and comfort, quality at value, consistent service levels, continuous improvement, technology-driven efficiency and strong corporate values.",
+    "Six principles behind Cofreth's service: safety and comfort, quality at value, consistency, continuous improvement, technology and strong values.",
   alternates: { canonical: '/about/philosophy' },
   openGraph: { title: 'Our Philosophy | Cofreth Malaysia', url: 'https://www.cofreth.com.my/about/philosophy' },
 };

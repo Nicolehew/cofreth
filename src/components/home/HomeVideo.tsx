@@ -3,8 +3,9 @@ import { useState } from 'react';
 import { Play } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
-const VIDEO_STATS = ['38+', '30+', '5×', '5×'];
+const VIDEO_STATS = [`${YEARS_IN_BUSINESS}`, '30+', '5×', '5×'];
 
 export default function HomeVideo() {
   const [playing, setPlaying] = useState(false);

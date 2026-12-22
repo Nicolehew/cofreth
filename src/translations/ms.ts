@@ -18,7 +18,7 @@ const ms = {
   },
   hero: {
     slide1Lines: ['Persekitaran Binaan', 'Memberi'], slide1Accent: 'KEYAKINAN',
-    slide1Sub: 'Lebih 38 tahun kecemerlangan pengurusan fasiliti yang dipercayai di seluruh Malaysia.',
+    slide1Sub: 'Kecemerlangan pengurusan fasiliti yang dipercayai di seluruh Malaysia sejak 1986.',
     slide2Lines: ['Pengurusan Fasiliti', 'Menyeluruh'], slide2Accent: 'Penyelesaian',
     slide2Sub: 'Perkhidmatan FM komprehensif berasaskan teknologi untuk setiap sektor.',
     slide3Lines: ['Kami KURANGKAN Jumlah', 'Kos'], slide3Accent: 'Pemilikan',
@@ -77,7 +77,7 @@ const ms = {
     about: {
       heroEyebrow: 'Cofreth Sekilas Pandang',
       heroEyebrowSub: 'No. Reg. 198601002912 (152066-P) · Est. 1986, Subang Jaya',
-      heroTitle1: '38 Tahun', heroTitleAccent: 'Kecemerlangan FM',
+      heroTitle1: 'Kecemerlangan FM', heroTitleAccent: 'Sejak 1986',
       heroSubtitle: 'Sejak 1986, Cofreth menjadi pelopor Malaysia dalam pengurusan fasiliti bersepadu, perkhidmatan tenaga, dan penyelesaian persekitaran binaan mampan.',
       heroStats: ['Tahun Kecemerlangan', 'Pelanggan Utama', 'Pensijilan ISO', 'Frost & Sullivan'],
       nav: {
@@ -99,7 +99,7 @@ const ms = {
       },
       firstsSection: {
         eyebrow: 'Pencapaian Pertama Kami', title: 'Pencapaian Terdepan dalam Industri',
-        subtitle: 'Selama lebih 38 tahun, Cofreth telah menjadi pelopor dalam FM dan perkhidmatan tenaga — menetapkan piawaian yang masih diikuti industri hingga hari ini.',
+        subtitle: 'Sejak 1986, Cofreth telah menjadi pelopor dalam FM dan perkhidmatan tenaga — menetapkan piawaian yang masih diikuti industri hingga hari ini.',
         milestones: [
           'Cofreth (M) Sdn Bhd diperbadankan di Malaysia (No. Reg. 198601002912 | 152066-P)',
           'Syarikat FM pertama di Malaysia mencapai akreditasi ISO 9002:1994; Pertama menyediakan Kontrak FM Komprehensif',
@@ -116,7 +116,7 @@ const ms = {
           'Anugerah BrandLaureate SMEs BestBrands — Kategori Pengurusan Fasiliti Perindustrian',
           'ESCO pertama memenangi Hadiah Pertama di Anugerah Tenaga Kebangsaan (NEA) pertama · Anugerah SME Icons · Naib Johan Anugerah Tenaga ASEAN',
           'Juara Kontrak Prestasi Tenaga (EPC) NEA 2021 — bersama Besi Apac',
-          'ESCO disijil 5× ISO dengan 38+ tahun kecemerlangan, melayani lapangan terbang, pusat data, universiti dan bangunan ikonik di seluruh Malaysia',
+          'ESCO disijil 5× ISO yang ditubuhkan pada 1986, melayani lapangan terbang, pusat data, universiti dan bangunan ikonik di seluruh Malaysia',
         ],
       },
       philosophySection: {
@@ -308,7 +308,7 @@ const ms = {
     home: {
       awards: {
         eyebrow: 'Pengiktirafan', title1: 'Kecemerlangan', titleAccent: 'Diiktiraf Industri',
-        subtitle: 'Lebih 38 tahun prestasi pemenang anugerah — daripada juara tenaga kebangsaan hingga pengiktirafan serantau ASEAN.',
+        subtitle: 'Prestasi pemenang anugerah sejak 1986 — daripada juara tenaga kebangsaan hingga pengiktirafan serantau ASEAN.',
         items: [
           { body: 'Anugerah Tenaga Kebangsaan (NEA)', title: 'Juara — Kontrak Prestasi Tenaga' },
           { body: 'Anugerah Tenaga ASEAN', title: 'Pengiktirafan Serantau ASEAN — Singapura' },
@@ -326,7 +326,7 @@ const ms = {
       firsts: {
         eyebrow: 'Pencapaian Pertama Industri', title1: 'Pencapaian', titleAccent: 'Pertama Kami',
         subtitle: 'Selama hampir empat dekad, Cofreth telah memimpin industri FM dan tenaga Malaysia — mempelopori piawaian baharu, teknologi baharu dan cara baharu untuk berkhidmat kepada pelanggan dengan lebih baik.',
-        ctaBadge: '10 pencapaian pertama industri dalam 38 tahun', ctaLink: 'Kisah Penuh Kami',
+        ctaBadge: '10 pencapaian pertama industri sejak 1986', ctaLink: 'Kisah Penuh Kami',
         items: [
           { badge: '🏆 Pertama di Malaysia', title: 'Syarikat FM Disijil ISO', desc: 'Syarikat Pengurusan Fasiliti pertama di Malaysia mencapai akreditasi ISO 9002:1994 — menetapkan penanda aras kualiti untuk keseluruhan industri.' },
           { badge: '🥇 Pertama di Malaysia', title: 'Kontrak FM Komprehensif', desc: 'Pertama menyediakan Kontrak Pengurusan Fasiliti Komprehensif — memperkenalkan model FM sumber tunggal yang kini menjadi piawaian industri.' },
@@ -359,7 +359,7 @@ const ms = {
       },
       video: {
         eyebrow: 'Siapa Kami', title1: 'Lihat Cofreth', titleAccent: 'Beraksi',
-        subtitle: '38 tahun kecemerlangan pengurusan fasiliti di seluruh Malaysia — daripada lapangan terbang hingga pusat data. Saksikan kisah kami.',
+        subtitle: 'Kecemerlangan pengurusan fasiliti di seluruh Malaysia sejak 1986 — daripada lapangan terbang hingga pusat data. Saksikan kisah kami.',
         caption: 'Cofreth (M) Sdn Bhd — Video Korporat',
         tagline: 'Syarikat Perkhidmatan FM & Tenaga Terkemuka Malaysia',
         statsLabels: ['Tahun Kecemerlangan', 'Pelanggan Utama', 'Anugerah Frost & Sullivan', 'Disijil ISO'],
@@ -368,7 +368,7 @@ const ms = {
         eyebrow: 'Mengapa Pilih Kami', title: 'Kelebihan Cofreth',
         subtitle: 'Dekad kepakaran, teknologi terkini, dan komitmen terhadap kecemerlangan menjadikan kami penyedia penyelesaian FM dan tenaga terkemuka Malaysia.',
         items: [
-          { title: 'Pengalaman 38+ Tahun', desc: 'Ditubuhkan pada 1986, antara penyedia FM Menyeluruh paling berpengalaman di Malaysia dengan rekod prestasi terbukti.' },
+          { title: 'Pengalaman Sejak 1986', desc: 'Ditubuhkan pada 1986, antara penyedia FM Menyeluruh paling berpengalaman di Malaysia dengan rekod prestasi terbukti.' },
           { title: 'Disijil ISO 5×', desc: 'Disijil di bawah ISO 9001, 14001, 45001, 50001 dan 41001 — kualiti, alam sekitar, keselamatan, tenaga dan FM.' },
           { title: 'Pemimpin Inovasi Tenaga', desc: 'Pertama di Asia mereka bentuk Sistem Penyejukan Daerah dengan Penyimpanan Tenaga Haba (1997–2000).' },
           { title: 'ESCO Berdaftar', desc: 'Diakreditasi oleh Malaysia Green Technology Corporation dan MAESCO untuk perkhidmatan tenaga.' },
@@ -397,7 +397,7 @@ const ms = {
     careers: {
       heroEyebrow: 'Sertai Pasukan Kami', heroEyebrowSub: 'Kami sedang mengambil pekerja — Subang Jaya & seluruh negara',
       heroTitle1: 'Bina Kerjaya Anda', heroTitleAccent: 'Bersama Cofreth',
-      heroSubtitle: 'Sertai syarikat Pengurusan Fasiliti dan Perkhidmatan Tenaga terkemuka Malaysia. 38 tahun kecemerlangan — dan kami masih berkembang. Jadilah sebahagian daripada pasukan yang membentuk persekitaran binaan.',
+      heroSubtitle: 'Sertai syarikat Pengurusan Fasiliti dan Perkhidmatan Tenaga terkemuka Malaysia. Ditubuhkan pada 1986 — dan kami masih berkembang. Jadilah sebahagian daripada pasukan yang membentuk persekitaran binaan.',
       heroStats: ['Tahun Pertumbuhan', 'Pelanggan Utama', 'Pemenang Anugerah', 'Pensijilan ISO'],
       lifeEyebrow: 'Kehidupan di Cofreth', lifeTitle: 'Manusia Sebenar. Kerja Sebenar.',
       whyEyebrow: 'Mengapa Sertai Kami', whyTitle: 'Mengapa Bekerja di Cofreth?',
@@ -431,7 +431,7 @@ const ms = {
         { title: 'Faedah Komprehensif', desc: 'Gaji kompetitif, perlindungan perubatan, bonus prestasi dan semakan kenaikan tahunan.' },
         { title: 'Keseimbangan Kerja-Kehidupan', desc: 'Persekitaran sokongan yang menghormati masa peribadi dengan kerja fleksibel apabila memungkinkan.' },
         { title: 'Kerja yang Bermakna', desc: 'Menyumbang secara langsung kepada perjalanan kemampanan Malaysia melalui program tenaga dan bangunan hijau.' },
-        { title: 'Budaya Pasukan yang Hebat', desc: '38+ tahun persahabatan — pasukan profesional namun rapat yang meraikan kejayaan bersama.' },
+        { title: 'Budaya Pasukan yang Hebat', desc: 'Persahabatan terjalin sejak 1986 — pasukan profesional namun rapat yang meraikan kejayaan bersama.' },
         { title: 'Pengalaman Pelbagai', desc: 'Bekerja merentasi lapangan terbang, pusat data, pusat konvensyen, universiti dan bangunan ikonik.' },
       ],
       areas: [
@@ -446,7 +446,7 @@ const ms = {
     clientele: {
       heroEyebrow: 'Pelanggan Kami', heroEyebrowSub: 'Perbankan · Industri · Telco · Hartanah · Kerajaan',
       heroTitle1: 'Dipercayai oleh', heroTitleAccent: 'Organisasi Terkemuka Malaysia',
-      heroSubtitle: 'Selama lebih 38 tahun, Cofreth telah mendapat kepercayaan 30+ organisasi paling dihormati Malaysia merentasi sektor perbankan, industri, telekomunikasi, dan hartanah.',
+      heroSubtitle: 'Sejak 1986, Cofreth telah mendapat kepercayaan 30+ organisasi paling dihormati Malaysia merentasi sektor perbankan, industri, telekomunikasi, dan hartanah.',
       quote: 'Pelanggan kami memilih Cofreth bukan hanya kerana kepakaran teknikal kami, tetapi kerana komitmen kami terhadap akauntabiliti, ketelusan, dan hasil yang terjamin.',
       quoteAuthor: 'Kepimpinan Cofreth',
       sectors: ['Perbankan & Kewangan', 'Insurans', 'Perindustrian & Pembuatan', 'Telekomunikasi', 'Hartanah & Hospitaliti'],
@@ -551,7 +551,7 @@ const ms = {
           { title: 'Pengurusan Fasiliti Menyeluruh', desc: 'Perkhidmatan FM Menyeluruh kami menyediakan penyelesaian sumber tunggal untuk semua keperluan fasiliti anda. Kami mengurus spektrum penuh perkhidmatan keras dan lembut, memastikan operasi lancar merentasi seluruh portfolio anda.', points: ['Satu titik akauntabiliti', 'Perkhidmatan keras & lembut bersepadu', 'Penyelenggaraan pencegahan & pembetulan', 'Pengurusan kitaran hayat aset', 'Meja bantuan & tindak balas pantas 24/7'] },
           { title: 'Operasi & Penyelenggaraan', desc: 'Perkhidmatan O&M kami direka untuk memaksimumkan masa operasi peralatan, meminimumkan kerosakan, dan mengurangkan jumlah kos pemilikan. Kami menggunakan juruteknik terlatih dan jadual PPM berstruktur untuk memastikan semua sistem MEP dalam keadaan terbaik.', points: ['Penyelenggaraan Mekanikal, Elektrik & Paip (MEP)', 'Penyelenggaraan Pencegahan Terancang (PPM)', 'Penyelenggaraan pembetulan & tindak balas kecemasan', 'Pemantauan sistem tenaga', 'Pematuhan keperluan kawal selia'] },
           { title: 'Due Diligence Teknikal', desc: 'Sebelum memperoleh, menyewa, atau membaik pulih hartanah, perkhidmatan Due Diligence Teknikal kami menyediakan penilaian bebas dan pakar tentang keadaan bangunan, prestasi sistem, dan liabiliti penyelenggaraan masa depan.', points: ['Penilaian keadaan bangunan', 'Penilaian sistem MEP', 'Semakan pematuhan & kawal selia', 'Ramalan perbelanjaan modal', 'Laporan teknikal bebas'] },
-          { title: 'Perkhidmatan Perundingan FM', desc: 'Berdasarkan 38+ tahun kepakaran FM, pasukan perundingan kami memberikan nasihat strategik tentang strategi FM, perolehan, penanda aras, dan penambahbaikan prestasi.', points: ['Strategi & tadbir urus FM', 'Sokongan perolehan & tender', 'Penanda aras prestasi', 'Penambahbaikan proses & pembangunan SLA', 'Latihan & pembinaan keupayaan'] },
+          { title: 'Perkhidmatan Perundingan FM', desc: 'Berdasarkan kepakaran FM sejak 1986, pasukan perundingan kami memberikan nasihat strategik tentang strategi FM, perolehan, penanda aras, dan penambahbaikan prestasi.', points: ['Strategi & tadbir urus FM', 'Sokongan perolehan & tender', 'Penanda aras prestasi', 'Penambahbaikan proses & pembangunan SLA', 'Latihan & pembinaan keupayaan'] },
         ],
       },
       energy: {
@@ -621,6 +621,7 @@ const ms = {
     privacyPolicy: 'Dasar Privasi',
     terms: 'Terma Perkhidmatan',
     copyright: 'Cofreth (M) Sdn Bhd (152066-P). Hak Cipta Terpelihara.',
+    whyLabel: 'Mengapa Cofreth',
     awardsLabel: 'Anugerah & Pengiktirafan',
     groupLabel: 'Kumpulan Syarikat',
     servicesLabel: 'Perkhidmatan',

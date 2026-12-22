@@ -4,7 +4,7 @@ import ServiceDetailPage from '@/components/pages/ServiceDetailPage';
 const data = {
   serviceKey: 'energy' as const,
   iconName: 'Zap',
-  heroImage: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1600&q=80&fit=crop',
+  heroImage: '/photos/transmission-towers-sunset.jpg',
 };
 
 import { JsonLd, breadcrumbSchema, serviceSchema, faqSchema } from '@/components/JsonLd';
@@ -17,9 +17,9 @@ const energyFaqs = [
 ];
 
 export const metadata = {
-  title: 'Energy Performance Contracting Malaysia | Award-Winning ESCO | Cofreth',
+  title: "Energy Performance Contracting (EPC)",
   description:
-    "Malaysia's leading ESCO for Energy Performance Contracting. Cofreth's CoPC® model guarantees measurable energy savings — you only pay for results delivered. NEA Champion 2021 & ASEAN Award Winner.",
+    "Energy Performance Contracting in Malaysia. Cofreth's CoPC® model guarantees measurable energy savings, so you only pay for results delivered.",
   alternates: { canonical: '/services/energy-services' },
   openGraph: {
     title:       'Energy Performance Contracting Malaysia | Award-Winning ESCO | Cofreth',

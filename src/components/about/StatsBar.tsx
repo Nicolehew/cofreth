@@ -1,9 +1,10 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const statValues = [
-  { value: 38, suffix: '+' },
+  { value: YEARS_IN_BUSINESS, suffix: '' },
   { value: 30, suffix: '+' },
   { value: 5,  suffix: '×' },
   { value: 5,  suffix: '×' },

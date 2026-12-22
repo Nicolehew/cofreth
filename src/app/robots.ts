@@ -6,10 +6,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/favicon.ico'],
+        disallow: '/api/',
       },
     ],
     sitemap: 'https://www.cofreth.com.my/sitemap.xml',
-    host:    'https://www.cofreth.com.my',
   };
 }

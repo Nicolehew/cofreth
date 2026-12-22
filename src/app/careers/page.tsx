@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import CareersPage from '@/components/pages/CareersPage';
 
 export const metadata = {
-  title: "Careers at Cofreth | Join Malaysia's FM & Energy Leader",
+  title: { absolute: "Careers at Cofreth | FM & Energy Jobs in Malaysia" },
   description:
     'Explore career opportunities in FM, energy & smart technology at Cofreth Malaysia. Based in Subang Jaya, Selangor. Join our award-winning team.',
   alternates: { canonical: '/careers' },

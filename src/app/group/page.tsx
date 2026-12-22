@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import GroupPage from '@/components/pages/GroupPage';
 
 export const metadata = {
-  title: 'Group of Companies | Cofreth Strategic Ecosystem',
+  title: "Group of Companies",
   description:
     "Cofreth's strategic partner network — BEST Energy, GIS-BIM, Archibus ASCHT & more. Delivering end-to-end FM & energy solutions across Malaysia.",
   alternates: { canonical: '/group' },

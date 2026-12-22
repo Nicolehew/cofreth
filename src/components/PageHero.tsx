@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 interface Stat { num: string; label: string }
@@ -34,14 +35,7 @@ export default function PageHero({
 
       {/* ── Full-bleed background photo ── */}
       <div className="absolute inset-0">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `url(${bgImage})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-          }}
-        />
+        <Image src={bgImage} alt="" fill preload sizes="100vw" className="object-cover" />
         {/* Dark overlay for legibility */}
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(10,24,16,0.88) 0%, rgba(10,24,16,0.65) 55%, rgba(10,24,16,0.72) 100%)' }} />
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(10,24,16,0.75) 0%, transparent 55%)' }} />

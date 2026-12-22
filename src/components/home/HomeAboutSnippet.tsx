@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Award, Users, Globe, Zap } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 export default function HomeAboutSnippet() {
   const left = useScrollReveal();
@@ -11,7 +12,7 @@ export default function HomeAboutSnippet() {
   const { t } = useLanguage();
 
   const highlights: { icon: React.ElementType; value: string; label: string; desc?: string }[] = [
-    { icon: Award, value: '38+', label: t.about.stat1Label, desc: t.about.stat1Desc },
+    { icon: Award, value: `${YEARS_IN_BUSINESS}`, label: t.about.stat1Label, desc: t.about.stat1Desc },
     { icon: Users, value: '100+', label: t.about.stat2Label, desc: t.about.stat2Desc },
     { icon: Globe, value: '5',   label: t.about.stat3Label, desc: t.about.stat3Desc },
     { icon: Zap, value: '#1', label: t.about.stat4Label, desc: t.about.stat4Desc },

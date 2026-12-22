@@ -4,7 +4,7 @@ import ServiceDetailPage from '@/components/pages/ServiceDetailPage';
 const data = {
   serviceKey: 'green' as const,
   iconName: 'Leaf',
-  heroImage: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&q=80&fit=crop',
+  heroImage: '/photos/solar-panels.jpg',
 };
 
 import { JsonLd, breadcrumbSchema, serviceSchema, faqSchema } from '@/components/JsonLd';
@@ -17,9 +17,9 @@ const greenFaqs = [
 ];
 
 export const metadata = {
-  title: 'Green Building Consultancy & GBI Certification Malaysia | Cofreth',
+  title: "Green Building & GBI Consultancy",
   description:
-    'GBI-accredited green building consultancy in Malaysia. Cofreth helps developers & building owners achieve Green Building Index certification, reduce carbon footprint & meet ESG targets. Portfolio includes KLIA2, PNB 1194 & more.',
+    "Green building consultancy in Malaysia: GBI certification, energy modelling, commissioning and solar PV. Projects include KLIA2 and PNB 1194.",
   alternates: { canonical: '/services/green-expertise' },
   openGraph: {
     title:       'Green Building Consultancy & GBI Certification Malaysia | Cofreth',

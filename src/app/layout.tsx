@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: '%s | Cofreth Malaysia',
   },
   description:
-    "Malaysia's leading Facilities Management & Energy Services company since 1986. ISO certified ESCO, 5× Frost & Sullivan Award winner. Serving airports, data centres & government buildings.",
+    "Facilities management and energy services in Malaysia since 1986. Cofreth serves airports, data centres, hospitals and government buildings nationwide.",
 
   applicationName: 'Cofreth (M) Sdn Bhd',
   authors:   [{ name: 'Cofreth (M) Sdn Bhd', url: BASE_URL }],

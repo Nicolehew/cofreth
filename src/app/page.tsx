@@ -15,7 +15,7 @@ import { JsonLd, COFRETH_ORG } from '@/components/JsonLd';
 export const metadata = {
   title: 'Cofreth Malaysia | Facilities Management & Energy Services',
   description:
-    "Malaysia's #1 FM & Energy company since 1986. ISO certified ESCO, 5× Frost & Sullivan Award winner. Serving airports, data centres & government buildings nationwide.",
+    "Facilities management and energy services in Malaysia since 1986. Cofreth serves airports, data centres, hospitals and government buildings nationwide.",
   alternates: { canonical: '/' },
   openGraph: {
     title:       'Cofreth Malaysia | Facilities Management & Energy Services',

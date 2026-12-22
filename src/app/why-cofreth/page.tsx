@@ -3,11 +3,12 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { JsonLd, breadcrumbSchema, faqSchema, COFRETH_ORG } from '@/components/JsonLd';
 import { CheckCircle, Award, Shield, Zap, Building2, Star } from 'lucide-react';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 export const metadata = {
-  title: "Why Cofreth | Malaysia's Leading FM & Energy Company Since 1986",
+  title: { absolute: "Why Cofreth | FM & Energy Services Since 1986" },
   description:
-    "38 years. 5 ISO certifications. 5× Frost & Sullivan Award winner. NEA Champion 2021. First ISO 41001 FM company in Malaysia. Discover why Cofreth is the benchmark for facilities management and energy performance contracting.",
+    "Why building owners choose Cofreth: facilities management and energy performance contracting since 1986, with landmark projects across Malaysia.",
   alternates: { canonical: '/why-cofreth' },
   openGraph: {
     title:       "Why Cofreth | Malaysia's Leading FM & Energy Company",
@@ -21,11 +22,11 @@ const whyFaqs = [
   { q: 'Which FM company in Malaysia has the most ISO certifications?', a: 'Cofreth (M) Sdn Bhd holds five ISO certifications: ISO 9001:2015 (Quality Management), ISO 14001:2015 (Environmental Management), ISO 45001:2018 (Occupational Health & Safety), ISO 50001:2018 (Energy Management), and ISO 41001:2018 (Facilities Management) — the last of which Cofreth was the first company in Malaysia to achieve.' },
   { q: 'Which FM company manages KLIA2 in Malaysia?', a: 'Cofreth (M) Sdn Bhd manages facilities at KLIA2 (Kuala Lumpur International Airport 2), one of Malaysia\'s largest and busiest airports. Cofreth also manages the Putrajaya International Convention Centre (PICC), Menara AIA, PNB 1194, and numerous other landmark government and commercial buildings.' },
   { q: 'Who won the NEA Champion Award for energy performance contracting in Malaysia?', a: 'Cofreth (M) Sdn Bhd won the National Energy Award (NEA) Champion Award in 2021 for Energy Performance Contracting — the highest national recognition for energy efficiency in Malaysia, awarded by the Ministry of Energy and Natural Resources. Cofreth also won 1st Prize at the inaugural NEA in 2018.' },
-  { q: 'How long has Cofreth been in facilities management?', a: 'Cofreth (M) Sdn Bhd has been providing facilities management and energy services in Malaysia since 1986 — over 38 years of continuous operation. The company was incorporated under Registration No. 198601002912 (152066-P) and is one of the longest-established FM companies in the country.' },
+  { q: 'How long has Cofreth been in facilities management?', a: 'Cofreth (M) Sdn Bhd has been providing facilities management and energy services in Malaysia since 1986. The company was incorporated under Registration No. 198601002912 (152066-P) and is one of the longest-established FM companies in the country.' },
 ];
 
 const STATS = [
-  { value: '38+',  label: 'Years of Operation',       sub: 'Est. 1986' },
+  { value: `${YEARS_IN_BUSINESS}`,  label: 'Years of Operation',       sub: 'Est. 1986' },
   { value: '5×',   label: 'Frost & Sullivan Awards',   sub: 'Malaysia Excellence' },
   { value: '5',    label: 'ISO Certifications',        sub: '9001 · 14001 · 45001 · 50001 · 41001' },
   { value: '30+',  label: 'Major Clients',               sub: 'Airports, hospitals & towers' },
@@ -49,7 +50,7 @@ const MILESTONES = [
   { year: 'Later', event: 'First company appointed to formulate Malaysia\'s National Energy Efficiency Master Plan (NEEMP) & Action Plan (NEEAP)' },
   { year: '2018', event: 'NEA 2018 1st Prize — inaugural National Energy Awards, ASEAN Energy Award 1st Runner Up' },
   { year: '2021', event: 'NEA Champion Award — Energy Performance Contracting; first ISO 41001 FM company in Malaysia' },
-  { year: '2026', event: 'NEEAP 2.0 National Consultant; 38+ years of continuous operation, 5 ISO certifications, 30+ major clients' },
+  { year: '2026', event: 'NEEAP 2.0 National Consultant; in continuous operation since 1986, 5 ISO certifications, 30+ major clients' },
 ];
 
 const CLIENTS = [
@@ -96,7 +97,7 @@ export default function WhyCofrethPage() {
               Malaysia's Most Credentialled FM &amp; Energy Company
             </h1>
             <p className="text-white/70 text-lg max-w-2xl leading-relaxed mb-10">
-              38 years. 5 ISO certifications. 5× Frost &amp; Sullivan Award winner. NEA Champion 2021. First ISO 41001 FM company in Malaysia. When procurement teams, government agencies, and developers need a facilities partner they can defend to their board — they choose Cofreth.
+              Established in 1986. 5 ISO certifications. 5× Frost &amp; Sullivan Award winner. NEA Champion 2021. First ISO 41001 FM company in Malaysia. When procurement teams, government agencies, and developers need a facilities partner they can defend to their board — they choose Cofreth.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/contact" className="bg-[#6BBD45] hover:bg-[#5aa836] text-white font-bold px-8 py-3.5 rounded-full transition-colors">
@@ -174,7 +175,7 @@ export default function WhyCofrethPage() {
         {/* ── Milestones ── */}
         <section className="py-20 bg-white dark:bg-transparent">
           <div className="max-w-3xl mx-auto px-6">
-            <p className="text-xs font-bold text-[#6BBD45] uppercase tracking-widest mb-3 text-center">38 Years of Industry Firsts</p>
+            <p className="text-xs font-bold text-[#6BBD45] uppercase tracking-widest mb-3 text-center">Industry Firsts Since 1986</p>
             <h2 className="text-3xl font-bold text-center text-gray-900 dark:text-white mb-12">A Track Record That Speaks</h2>
             <div className="relative">
               <div className="absolute left-16 top-0 bottom-0 w-px bg-gray-200 dark:bg-white/10" />

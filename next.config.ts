@@ -79,6 +79,9 @@ const nextConfig: NextConfig = {
       { source: '/images/ISO_41001-2018(FMS)(2023-2025).pdf',  destination: '/api/pdf/ISO_41001-2018_FMS.pdf',  permanent: true },
       { source: '/images/ISO_50001-2018(EnMS)(2023-2026).pdf', destination: '/api/pdf/ISO_50001-2018_EnMS.pdf', permanent: true },
 
+      /* ── Old /documents/*.pdf → current /api/pdf/ paths (301 permanent) ── */
+      { source: '/documents/:file(.*\\.pdf)', destination: '/api/pdf/:file', permanent: true },
+
       /* ── Old service brochure PDFs → relevant service pages ── */
       { source: '/images/Project\\ Management.pdf',       destination: '/services/facilities-management', permanent: true },
       { source: '/images/Move\\ Management.pdf',          destination: '/services/facilities-management', permanent: true },

@@ -1,13 +1,14 @@
 'use client';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Calendar, MapPin, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const NEWS_IMAGES = [
-  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80&fit=crop',
-  'https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&q=80&fit=crop',
-  'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&fit=crop',
+  '/photos/analytics-dashboard.jpg',
+  '/photos/wind-turbines-sunset.jpg',
+  '/photos/technician-equipment.jpg',
 ];
 
 function NewsItem({ item, image, index }: { item: { category: string; date: string; location: string; title: string; excerpt: string }; image: string; index: number }) {
@@ -17,8 +18,8 @@ function NewsItem({ item, image, index }: { item: { category: string; date: stri
       style={{ opacity: reveal.visible ? 1 : 0, transform: reveal.visible ? 'none' : 'translateY(40px)', transitionDelay: `${index * 100}ms` }}>
       <div className="group flex flex-col h-full bg-white border border-gray-100 hover:border-[#6BBD45]/30 rounded-3xl overflow-hidden hover:shadow-2xl transition-all duration-400 hover:-translate-y-2">
         <div className="relative h-52 overflow-hidden">
-          <img src={image} alt={item.title}
-            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <Image src={image} alt={item.title} fill sizes="(min-width: 768px) 33vw, 100vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-105" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
           <span className="absolute top-4 left-4 bg-[#6BBD45] text-white text-xs font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">{item.category}</span>
         </div>

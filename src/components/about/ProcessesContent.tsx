@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { X, Shield, CheckCircle, Leaf, Zap, Building2, ArrowRight, Eye } from 'lucide-react';
 import { AboutPageHero } from './AboutPageHero';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const CERT_META = [
   { code: 'ISO 45001:2018', icon: Shield, color: '#ef4444', pdf: '/api/pdf/ISO_45001-2018_OHS.pdf', valid: '2023–2026' },
@@ -135,7 +136,7 @@ export default function ProcessesContent() {
               </span>
             </div>
             <h2 className="font-black text-[#1B3A2D] leading-tight mb-4" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)' }}>
-              {pr.sirimTitle}<br /><span className="text-[#6BBD45]">SIRIM QAS International</span>
+              {pr.sirimTitle}{' '}<br /><span className="text-[#6BBD45]">SIRIM QAS International</span>
             </h2>
             <p className="text-gray-500 leading-relaxed mb-6 text-lg">
               {pr.sirimBody}
@@ -151,7 +152,7 @@ export default function ProcessesContent() {
             {[
               { num: '5',    ...pr.certStats[0] },
               { num: '2026', ...pr.certStats[1] },
-              { num: '38+',  ...pr.certStats[2] },
+              { num: `${YEARS_IN_BUSINESS}`,  ...pr.certStats[2] },
               { num: '100%', ...pr.certStats[3] },
             ].map(s => (
               <div key={s.label} className="bg-white border border-gray-100 rounded-2xl p-5">

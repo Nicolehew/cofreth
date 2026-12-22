@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero';
 import { ArrowRight, ExternalLink, Building2 } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const PARTNER_META = [
   { id: 1, name: 'BEST Energy Saving',    logo: '/partners/best.png',     website: 'https://best.energy/solutions/energy-monitoring', websiteLabel: 'best.energy',  color: '#f59e0b' },
@@ -93,16 +94,16 @@ export default function GroupPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/engineer-with-laptop.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
         stats={[
           { num: '5',    label: p.heroStats[0] },
           { num: '360°', label: p.heroStats[1] },
           { num: 'ASEAN', label: p.heroStats[2] },
-          { num: '38+',  label: p.heroStats[3] },
+          { num: `${YEARS_IN_BUSINESS}`,  label: p.heroStats[3] },
         ]}
       />
 

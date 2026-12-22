@@ -6,6 +6,7 @@ import { MapPin, ArrowRight, Building2, Zap, Leaf, Cpu, X, Download } from 'luci
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useState } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const projects = [
   {
@@ -306,12 +307,12 @@ export default function ProjectsPage() {
     <>
       {selected && <ProjectModal project={selected} onClose={() => setSelected(null)} />}
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/construction-site-team.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
-        stats={['16+', '38+', 'MY #1', 'ASEAN'].map((num, i) => ({ num, label: p.heroStats[i] }))}
+        stats={['16+', `${YEARS_IN_BUSINESS}`, 'MY #1', 'ASEAN'].map((num, i) => ({ num, label: p.heroStats[i] }))}
       />
 
       {/* Filtered grid */}

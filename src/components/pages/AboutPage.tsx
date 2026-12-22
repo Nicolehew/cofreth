@@ -5,6 +5,7 @@ import { CheckCircle, Award, ArrowRight, Menu, X } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useState, useEffect, useRef } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const NAV_IDS = ['about', 'firsts', 'philosophy', 'ims-policy', 'processes', 'values', 'governance', 'csr', 'sustainability', 'themes'];
 
@@ -152,12 +153,12 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/city-skyline-night.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
-        stats={['38+', '30+', '5×', '5×'].map((num, i) => ({ num, label: p.heroStats[i] }))}
+        stats={[`${YEARS_IN_BUSINESS}`, '30+', '5×', '5×'].map((num, i) => ({ num, label: p.heroStats[i] }))}
       />
 
       {/* Mobile nav */}

@@ -2,6 +2,7 @@
 import PageHero from '@/components/PageHero';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 const sectors = [
   {
@@ -98,12 +99,12 @@ export default function ClientelePage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/glass-office-towers.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
-        stats={['30+', '38+', '6', 'ASEAN'].map((num, i) => ({ num, label: p.heroStats[i] }))}
+        stats={['30+', `${YEARS_IN_BUSINESS}`, '6', 'ASEAN'].map((num, i) => ({ num, label: p.heroStats[i] }))}
       />
 
       <section className="py-20 bg-white">

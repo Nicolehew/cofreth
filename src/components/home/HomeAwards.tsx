@@ -24,7 +24,7 @@ export default function HomeAwards() {
             <div className="w-10 h-px bg-[#6BBD45]" />
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-white mb-4 leading-tight">
-            {p.title1}<br /><span className="text-[#6BBD45]">{p.titleAccent}</span>
+            {p.title1}{' '}<br /><span className="text-[#6BBD45]">{p.titleAccent}</span>
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto">{p.subtitle}</p>
         </div>

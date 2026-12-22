@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import ServicesOverviewPage from '@/components/pages/ServicesOverviewPage';
 
 export const metadata = {
-  title: 'FM & Energy Services Malaysia | Cofreth',
+  title: "FM, Energy & Green Building Services",
   description:
     'Integrated FM, Energy, Green Building & Smart Technology solutions. ISO certified, award-winning delivery across Malaysia since 1986.',
   alternates: { canonical: '/services' },

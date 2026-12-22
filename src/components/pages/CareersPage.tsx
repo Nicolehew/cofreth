@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero';
 import { ArrowRight, Mail, Phone, MapPin, CheckCircle2, Maximize2, Briefcase, Users, TrendingUp, Heart, Shield, Zap, Building2, Leaf, Cpu, HardHat, BarChart2 } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { YEARS_IN_BUSINESS } from '@/lib/company';
 
 // Both recipients get every application; comma-separated is the RFC 6068 form
 // for multiple mailto: addressees.
@@ -85,13 +86,13 @@ export default function CareersPage() {
   return (
     <>
       <PageHero
-        bgImage="https://images.unsplash.com/photo-1521737604082-14b2d77a0c0b?auto=format&fit=crop&w=1920&q=90"
+        bgImage="/photos/team-at-table.jpg"
         eyebrow={p.heroEyebrow}
         eyebrowSub={p.heroEyebrowSub}
-        title={<>{p.heroTitle1}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
+        title={<>{p.heroTitle1}{' '}<br /><span className="text-[#6BBD45]">{p.heroTitleAccent}</span></>}
         subtitle={p.heroSubtitle}
         stats={[
-          ...['38+', '30+', '5×', '5'].map((num, i) => ({ num, label: p.heroStats[i] })),
+          ...[`${YEARS_IN_BUSINESS}`, '30+', '5×', '5'].map((num, i) => ({ num, label: p.heroStats[i] })),
         ]}
       />
 
@@ -108,39 +109,39 @@ export default function CareersPage() {
           </div>
           {/* Asymmetric photo grid */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-3">
-            <div className="col-span-2 row-span-2 rounded-2xl overflow-hidden h-72 md:h-auto">
-              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
-                alt="Engineer inspecting building systems" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative col-span-2 row-span-2 rounded-2xl overflow-hidden h-72 md:h-auto">
+              <Image src="/photos/construction-workers.jpg"
+                alt="Engineer inspecting building systems" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-36">
-              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80"
-                alt="Technician at work" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-36">
+              <Image src="/photos/engineer-with-laptop.jpg"
+                alt="Technician at work" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-36">
-              <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=600&q=80"
-                alt="Team meeting" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-36">
+              <Image src="/photos/office-meeting-bw.jpg"
+                alt="Team meeting" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-36">
-              <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80"
-                alt="Building engineer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-36">
+              <Image src="/photos/construction-site-team.jpg"
+                alt="Building engineer" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-36">
-              <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80"
-                alt="Professionals collaborating" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-36">
+              <Image src="/photos/colleagues-high-five.jpg"
+                alt="Professionals collaborating" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
           </div>
           <div className="grid grid-cols-3 gap-3">
-            <div className="rounded-2xl overflow-hidden h-40">
-              <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=600&q=80"
-                alt="Modern facility" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-40">
+              <Image src="/photos/glass-office-towers.jpg"
+                alt="Modern facility" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-40">
-              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=80"
-                alt="Office environment" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-40">
+              <Image src="/photos/office-corridor.jpg"
+                alt="Office environment" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
-            <div className="rounded-2xl overflow-hidden h-40">
-              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80"
-                alt="Professional workspace" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div className="relative rounded-2xl overflow-hidden h-40">
+              <Image src="/photos/office-interior.jpg"
+                alt="Professional workspace" fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover hover:scale-105 transition-transform duration-700" />
             </div>
           </div>
         </div>

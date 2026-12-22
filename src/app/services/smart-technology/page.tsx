@@ -4,7 +4,7 @@ import ServiceDetailPage from '@/components/pages/ServiceDetailPage';
 const data = {
   serviceKey: 'smart' as const,
   iconName: 'Cpu',
-  heroImage: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80&fit=crop',
+  heroImage: '/photos/technician-equipment.jpg',
 };
 
 import { JsonLd, breadcrumbSchema, serviceSchema, faqSchema } from '@/components/JsonLd';
@@ -17,9 +17,9 @@ const smartFaqs = [
 ];
 
 export const metadata = {
-  title: 'Smart Building Technology Malaysia | ARCHIBUS, BIM & IoT | Cofreth',
+  title: "Smart Building Technology, BIM & IoT",
   description:
-    'Smart building technology solutions in Malaysia. Cofreth delivers ARCHIBUS TIFM, BIM, IoT monitoring & Building Management Systems for intelligent, data-driven facility operations.',
+    "Smart building technology in Malaysia: ARCHIBUS TIFM, BIM, IoT monitoring and building management systems for data-driven facility operations.",
   alternates: { canonical: '/services/smart-technology' },
   openGraph: {
     title:       'Smart Building Technology Malaysia | ARCHIBUS, BIM & IoT | Cofreth',
