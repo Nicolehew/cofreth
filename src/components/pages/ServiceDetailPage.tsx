@@ -130,6 +130,44 @@ function FaqSection({ serviceKey }: { serviceKey: keyof typeof FAQ_DATA }) {
   );
 }
 
+/* Facts below are taken from SIRIM certificate FMS 00102. Update them when it is renewed. */
+function Iso41001Section() {
+  const facts = [
+    ['Certified organisation', 'Cofreth (M) Sdn Bhd'],
+    ['Standard', 'ISO 41001:2018, Facility management systems'],
+    ['Scope', 'Provision of facility management systems for integrated facilities management services'],
+    ['Certification body', 'SIRIM QAS International'],
+    ['Certificate number', 'FMS 00102'],
+    ['First certified', '4 December 2019'],
+    ['Valid until', '3 December 2028'],
+  ];
+  return (
+    <section id="iso-41001" className="py-20 bg-white border-t border-gray-100">
+      <div className="max-w-3xl mx-auto px-6">
+        <h2 className="text-2xl md:text-3xl font-bold text-[#1B3A2D] mb-4">Is Cofreth ISO 41001 certified?</h2>
+        <p className="text-gray-600 leading-relaxed mb-8">
+          Yes. Cofreth (M) Sdn Bhd holds ISO 41001:2018 certification for integrated facilities management services, issued by SIRIM QAS International and valid until 3 December 2028.
+        </p>
+        <dl className="divide-y divide-gray-100 border-y border-gray-100 mb-8">
+          {facts.map(([k, v]) => (
+            <div key={k} className="grid sm:grid-cols-3 gap-1 py-3 text-sm">
+              <dt className="font-semibold text-gray-900">{k}</dt>
+              <dd className="sm:col-span-2 text-gray-600">{v}</dd>
+            </div>
+          ))}
+        </dl>
+        <h3 className="text-lg font-bold text-[#1B3A2D] mb-3">What is ISO 41001?</h3>
+        <p className="text-gray-600 leading-relaxed mb-6">
+          ISO 41001 is the international management system standard for facility management. It sets requirements for how an organisation plans, delivers, checks and improves facility management so that it supports what the client needs. It certifies the management system, not the condition of any one building.
+        </p>
+        <a href="/api/pdf/ISO_41001-2018_FMS.pdf" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#1B3A2D] underline">
+          View the certificate (PDF)
+        </a>
+      </div>
+    </section>
+  );
+}
+
 interface Props {
   serviceKey: 'fm' | 'energy' | 'green' | 'smart';
   iconName: string;
@@ -183,6 +221,8 @@ export default function ServiceDetailPage({ serviceKey, iconName, heroImage }: P
           ))}
         </div>
       </section>
+
+      {serviceKey === 'fm' && <Iso41001Section />}
 
       {/* FAQ */}
       <FaqSection serviceKey={serviceKey} />
